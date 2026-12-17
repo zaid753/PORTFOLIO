@@ -1,4 +1,5 @@
 import { Project } from '../types';
+import opsechoCover from '../assets/images/opsecho_cover_1797521214755.jpg';
 
 export const projects: Project[] = [
   {
@@ -62,15 +63,15 @@ export const projects: Project[] = [
     image: 'https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&w=800&q=80'
   },
   {
-    id: 'nebulahand',
-    title: 'NEBULA HAND',
-    description: 'Gesture control: Real-Time Hand-Controlled Particle System',
-    tech: ['Hardware', 'Robotics', 'C++', 'Arduino'],
-    github: 'https://github.com/zaid753/NEBULA-HAND',
-    link: 'https://nebula-hand-beta.vercel.app/',
-    category: 'Hardware',
-    accent: '#EC4899',
-    tag: 'Hardware',
-    image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80'
+    id: 'opsecho',
+    title: 'OpsECHO',
+    description: 'Voice-native AI Incident Commander powered by Agora RTC and Gemini Multimodal Live API for real-time incident response.',
+    tech: ['React', 'Node.js', 'Express.js', 'Gemini API', 'Agora RTC', 'Socket.io', 'Tailwind CSS'],
+    github: 'https://github.com/zaid753/OpsEcho',
+    link: 'https://opsecho-1-main.vercel.app/',
+    category: 'AI/ML',
+    accent: '#2563EB',
+    tag: 'AI-Powered',
+    image: opsechoCover
   }
 ];

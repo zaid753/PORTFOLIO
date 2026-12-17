@@ -28,7 +28,7 @@ const achievements = [
     date: 'February 2026'
   },
   {
-    title: '350+ LeetCode',
+    title: '450+ LeetCode',
     description: 'Arrays, Strings, Trees, Graphs, DP',
     longDescription: 'Consistently solving algorithmic challenges to sharpen problem-solving skills and master data structures including Dynamic Programming, Graphs, and Trees. Demonstrates a strong foundation in computer science principles.',
     icon: Code,

@@ -8,8 +8,8 @@ export function About() {
   const { t } = useLanguage();
 
   const stats = [
-    { label: t.about.stats.projects, value: '8+' },
-    { label: t.about.stats.leetcode, value: '350+' },
+    { label: t.about.stats.projects, value: '10+' },
+    { label: t.about.stats.leetcode, value: '450+' },
     { label: t.about.stats.students, value: '1000+' },
     { label: t.about.stats.participation, value: '10+' },
   ];

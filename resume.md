@@ -47,7 +47,7 @@ _Campus Mantri (Jan 2026 – May 2026)_
 - **Winner** — HACKFEST by SDC, REC Banda (2026)
 - **Finalist** — HACKSPACE by GDG Cloud Noida (2026)
 - **Finalist** — HACKFEST by GDG Cloud New Delhi (2025)
-- **250+ LeetCode** — Arrays, Strings, Trees, Graphs, DP
+- **450+ LeetCode** — Arrays, Strings, Trees, Graphs, DP
 - **Open Source** — IIT Kanpur Virtual Labs (MoE) & Code Social; PRs merged to production
 
 ## Certifications
